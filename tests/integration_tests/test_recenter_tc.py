@@ -8,6 +8,13 @@
 # integration test functionality required by all repositories.
 #######################################################################################
 
+#######################################################################################
+#######################################################################################
+# Start basic pytest imports
+# These can be copied as is between repositories and provide the basic pytest-based
+# integration test functionality required by all repositories.
+#######################################################################################
+
 """Pytest file for calling integration bash scripts."""
 
 import os
