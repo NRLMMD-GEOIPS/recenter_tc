@@ -7,7 +7,6 @@ import logging
 from os.path import dirname
 
 from geoips.filenames.base_paths import make_dirs
-import archer.utilities.DisplayToolbox as ditbx
 
 LOG = logging.getLogger(__name__)
 
@@ -18,6 +17,8 @@ name = "archer_image"
 
 def call(xarray_dict, output_filename=None):
     """Call archer plot_diag_3panel routine."""
+    import archer.utilities.DisplayToolbox as ditbx
+
     LOG.info("Calling archer plot_diag_3panel")
     make_dirs(dirname(output_filename))
     ditbx.plot_diag_3panel(

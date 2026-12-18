@@ -1,0 +1,21 @@
+bug fix:
+- title: 'Update archer dependency to remove matplotlib settings'
+  description: |
+    Update archer git repo to not explicitly set matplotlib settings on import, screwing up all sorts of other repo outputs.
+    Currently pointing to biosafetylvl5 archer repo, forked from mindyls. :)
+
+    Additionally, move archer import into call to avoid issues with top level import.
+  files:
+    deleted:
+    - ''
+    moved:
+    - ''
+    added:
+    - ''
+    modified:
+    - 'pyproject.toml'
+    - 'recenter_tc/plugins/modules/output_formatters/archer_image.py'
+  date:
+    start: 2026/11/24
+    finish: 2026/11/24
+
